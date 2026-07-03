@@ -1,0 +1,111 @@
+:root {
+  /* Paleta corporativa Master Environment SAS */
+  --color-cream: #f7f1d6;
+  --color-cream-soft: #fbf8ea;
+  --color-navy: #0d4d76;
+  --color-navy-dark: #093a5c;
+  --color-blue: #14618f;
+  --color-blue-light: #2fa8e0;
+  --color-green: #2fa836;
+  --color-green-dark: #1c7a2b;
+  --color-green-light: #79c94f;
+  --color-text: #123249;
+  --color-text-soft: #35526a;
+  --color-text-inverse: #f7f1d6;
+  --color-border: rgba(13, 77, 118, 0.14);
+
+  --shadow-card: 0 12px 28px rgba(9, 58, 92, 0.12);
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --container-width: 1180px;
+
+  --sans: 'Segoe UI', system-ui, Roboto, Arial, sans-serif;
+
+  font: 17px/1.6 var(--sans);
+  color: var(--color-text);
+  background: var(--color-cream);
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--sans);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn--primary {
+  background: var(--color-green);
+  color: #fff;
+}
+
+.btn--primary:hover {
+  background: var(--color-green-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+
+.btn--outline-inverse {
+  background: transparent;
+  color: var(--color-cream);
+  border-color: var(--color-cream);
+}
+
+.btn--outline-inverse:hover {
+  background: var(--color-cream);
+  color: var(--color-navy-dark);
+  transform: translateY(-2px);
+}
